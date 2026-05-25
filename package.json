@@ -38,6 +38,6 @@
   "author": "Club Studio Ltd <dev@clubstudio.co.uk>",
   "license": "MIT",
   "dependencies": {
-    "jquery": "^3.2.1"
+    "jquery": "^3.5.0"
   }
 }
